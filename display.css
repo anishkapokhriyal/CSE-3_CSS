@@ -1,0 +1,21 @@
+.container {
+  border: 1px solid black;
+  padding: 15px;
+  text-align: center;
+}
+
+.card {
+  display: inline-block; /* Places cards side-by-side */
+  width: 120px;          /* Sets box width */
+  height: 150px;         /* Sets box height */
+  margin: 10px;          /* Adds space between cards */
+  padding-top: 20px;
+}
+
+.green {
+  background-color: lightgreen;
+}
+
+.red {
+  background-color: lightcoral;
+}
